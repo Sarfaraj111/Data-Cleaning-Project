@@ -1,0 +1,1 @@
+This is a data cleaning project for data analyst , where a raw data table has been provided and in the project you have to standardize thw data , remove the duplicate data, and remove unnecessary rows and column using SQL.
